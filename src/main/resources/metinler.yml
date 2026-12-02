@@ -1,0 +1,13 @@
+# MetinTaşlarının Kaydedildiği Dosya
+# Metin taşında placeholder kullanabileceğin iki yer var: bossbar yazısı ve ödül komutları.
+  
+  #Bossbar yazısı
+
+#Placeholder	Ne yazar
+#%metin%	Taşın ismi
+#%can%	Kalan can
+#%maxcan%	Maksimum can
+#%yuzde%	Kalan can yüzdesi, % işaretiyle birlikte
+#%oyuncu%	Taşın yanındaki oyuncu sayısı
+#%sure%	Taşın yok olmasına kalan süre
+#%son_vuran%	Taşa en son vuran oyuncunun adı

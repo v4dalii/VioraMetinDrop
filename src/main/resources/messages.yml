@@ -1,0 +1,26 @@
+prefix: "&5&lVioraNetwork &8┃ "
+
+messages:
+
+  general:
+    no-permission: "{prefix}&c✖ &cBu komutu kullanamazsın."
+
+  metin:
+    created: "{prefix}&a✔ &d%name% &aoluşturuldu."
+    already-exists: "{prefix}&c✖ &d%name% &czaten mevcut."
+    not-found: "{prefix}&c✖ &d%name% &cbulunamadı."
+    # Taş kırıldı / ortaya çıktı duyuruları artık kodda (çerçeveli duyuru olarak) üretiliyor.
+    broken: "{prefix}&a✔ &f%player% &7isimli oyuncu &d%name% Taşı&7'nı kırdı ve &6ödülü kazandı!"
+    only-sword: "{prefix}&c✖ &cBu taşa uygun kılıçla vurmalısın!"
+
+    location-saved: "{prefix}&a✔ &d%name% &akonumu kaydedildi."
+
+    spawned: "{prefix}&d%name% Taşı &7ortaya çıktı!"
+    removed: "{prefix}&c✖ &d%name% &ckaldırıldı."
+
+    world-not-found: "{prefix}&c✖ &cDünya bulunamadı."
+
+    usage-create: "{prefix}&e➤ &e/metintasi oluştur <isim>"
+    usage-location: "{prefix}&e➤ &e/metintasi konum <isim>"
+    usage-start: "{prefix}&e➤ &e/metintasi baslat <isim>"
+    usage-remove: "{prefix}&e➤ &e/metintasi kaldir <isim>"

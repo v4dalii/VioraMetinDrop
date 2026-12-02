@@ -1,0 +1,17 @@
+name: VioraMetinDrop
+version: 2.0.0
+main: com.vioranetwork.airdropmetintasi.AirDropMetinTasi
+api-version: 1.19
+
+softdepend:
+  - ItemsAdder
+
+commands:
+  metintasi:
+    description: Metin Taşı Sistemi
+
+  airdrop:
+    description: AirDrop Sistemi
+
+  airdrop-metintasi:
+    description: Plugin reload komutu

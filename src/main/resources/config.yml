@@ -1,0 +1,11 @@
+metin:
+  default-health: 10000
+  # Metin taşı kimse tarafından kırılmazsa kendini kaldırma süresi (saniye)
+  default-duration-seconds: 600
+  # Yeni taşların varsayılan vuruş hasarı (GUI'den taş başına değiştirilebilir)
+  default-damage: 5.0
+  default-crit-damage: 10.0
+
+airdrop:
+  # Sandık açıldıktan sonra kendini imha etme süresi (saniye)
+  imha-suresi-saniye: 300
